@@ -16,3 +16,6 @@ At first, you might want to connect your application to a broker :
     client->connect();
     //....
     client->disconnect();
+
+
+TODO !
